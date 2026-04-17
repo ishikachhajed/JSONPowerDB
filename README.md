@@ -10,14 +10,14 @@ This project is created for educational purposes to gain practical knowledge of 
 ---
 
 ## Table of Contents
-- [Description] 
-- [Benefits of using JsonPowerDB] 
-- [Scope of functionalities]
-- [Examples of use] 
-- [Release History]
-- [Project status]
-- [Sources]  
-- [Other information] 
+- [Description](#description)  
+- [Benefits of using JsonPowerDB](#benefits-of-using-jsonpowerdb)  
+- [Scope of functionalities](#scope-of-functionalities)  
+- [Examples of use](#examples-of-use)  
+- [Release History](#release-history)  
+- [Project status](#project-status)  
+- [Sources](#sources)  
+- [Other information](#other-information)  
 
 ---
 
